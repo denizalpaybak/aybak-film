@@ -85,9 +85,7 @@
         "date": "#02 issue 2024",
         "indexOrder": 9,
         "videos": [
-            "sober_210323_video_1.mp4",
-            "sober_210323_video_2.mp4",
-            "sober_210323_video_3.mp4"
+            "sober_210323_video_1.mp4"
         ],
         "coverOverride": "sober_210323_video_1.mp4"
     }
